@@ -49,6 +49,9 @@ Set this false to not to render (hide) GameObject.
 ### GetComponent()
 To get a reference for a component of this GameObject.
 
+### Scene &GetCurrentScene()
+You can get a reference to scene where this GameObject is
+
 ## Virtual Methods
 
 ### Init()
