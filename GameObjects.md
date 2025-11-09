@@ -17,17 +17,32 @@ public:
 
 
 You can create GameObject from [Scene](https://github.com/ural89/ConsoleCraftEngine/wiki/Scene)
-You can either create simple game objects with calling
+
+You can either create simple game objects with calling:
 
 ``` cpp
 CreateGameObject("GameObject name", Vector(0,0));
-```
+``` 
 
 or you can create your game object class like this:
-```cpp
-auto newGameObject =new ExampleGameObject(*this); 
-AddGameObject(newGameObject, Vector2(5,5));
+
+``` cpp
+AddGameObject(new ExampleGameObject(*this), Vector2(5,5));
 ```
+## Moving GameObject
+Every GameObject contains a `transform` struct. 
+You can move GameObject by:
+``` cpp
+transform.MovePosition(x, y);
+```
+Also you can set a parent transform for a GameObject's transform:
+``` cpp
+auto weeapon = new Weapon(GetCurrentScene());
+weapon->transform.SetParent(player->transform);
+```
+in this example player will be parent of weapon. 
+So when player moves, weapon will move with it keeping its local position.
+
 ## Sprite
 sprite is vector of a vector to map sprite. You can draw sprite of a GameObject:
 ``` cpp
