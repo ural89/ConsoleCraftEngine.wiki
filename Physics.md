@@ -44,7 +44,7 @@ You can create joints between polygons. Create two polygons and add a joint betw
 ```c++
 void EntryScene::Init()
 {
-    m_PolygonCreator = new PolygonCreator(*this); //TODO: put polygon creator into scene?
+    m_PolygonCreator = new PolygonCreator(*this); 
     m_PolygonCreator->SetEditingActive(true);
     Vector2 rectPos = Vector2(10,10);
     Vector2 rectSize = Vector2(6, 6);
@@ -95,7 +95,7 @@ and in cpp:
 
 void EntryScene::Init()
 {
-    m_PolygonCreator = new PolygonCreator(*this); //TODO: put polygon creator into scene?
+    m_PolygonCreator = new PolygonCreator(*this); 
     m_PolygonCreator->SetEditingActive(true);
     Vector2 rectPos = Vector2(10,10);
     Vector2 rectSize = Vector2(6, 6);
