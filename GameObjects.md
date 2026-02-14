@@ -44,13 +44,15 @@ in this example player will be parent of weapon.
 So when player moves, weapon will move with it keeping its local position.
 
 ## Sprite
-sprite is vector of a vector to map sprite. You can draw sprite of a GameObject:
+You can set a sprite for a GameObject:
 ``` cpp
-sprite = {
-    {1, 2, 1},
-    {2, 0, 2},
-    {1, 2, 1}
-}
+Sprite sprite = {
+        {4, 4, 4},
+        {1, 0, 1},
+        {1, 2, 1},
+    };
+SetSprite(sprite);
+
 ```
 each number represents a different color. 0 means no character.
 ## Methods
