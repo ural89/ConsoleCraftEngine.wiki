@@ -61,10 +61,11 @@ Create and add **ParticleSource** component to example gameobject
 ``` cpp
 void ExampleGameObject::Init() {
     symbol = '8';
-    sprite = {
+    Sprite sprite = {
         {1, 1},
         {1, 1},
     };
+    SetSprite(sprite);
     auto inputEvent = BIND_EVENT_FN(ExampleGameObject::OnInput);
     Input::AddListener(inputEvent);
 
